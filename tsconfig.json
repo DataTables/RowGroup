@@ -18,9 +18,10 @@
 	"files": [
 		"src/dataTables.rowGroup.ts",
 		"src/integrations/rowGroup.dataTables.ts",
+		"src/integrations/rowGroup.bootstrap.ts",
 		"src/integrations/rowGroup.bootstrap4.ts",
 		"src/integrations/rowGroup.bootstrap5.ts",
-		"src/integrations/rowGroup.bootstrap.ts",
+		"src/integrations/rowGroup.bootstrap6.ts",
 		"src/integrations/rowGroup.bulma.ts",
 		"src/integrations/rowGroup.foundation.ts",
 		"src/integrations/rowGroup.jqueryui.ts",
